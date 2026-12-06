@@ -23,6 +23,16 @@ Open issues reviewed: 4
 ...
 ```
 
+## Demo
+
+[**97-second demo video**](video/minion-triage-demo.mp4) — rendered from the
+recorded run (gateway request log, report file, ledger). Shot list and
+re-record instructions: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
+
+![Real model, real issues: three gateway calls, then the report](docs/demo-run.png)
+
+![The result: four triaged issues with severity, area and next action](docs/demo-report.png)
+
 ## Why this workflow
 
 The Cortensor submission asks for *one useful, repeatable workflow*. Issue
