@@ -112,6 +112,7 @@ docs/
   PRODUCT_FEEDBACK.md     the same findings as actionable product feedback
   DEMO_SCRIPT.md          shot list for the 1–5 minute demo video
   SUBMISSION.md           paste-ready DoraHacks BUIDL text
+  ISSUE_DRAFT.md          two maintainer-grade bug reports, ready to file
 reports/             generated triage briefs (Markdown + JSON)
 runs/                gateway request logs and raw model replies from demo runs
 ```
