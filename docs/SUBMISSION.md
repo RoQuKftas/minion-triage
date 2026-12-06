@@ -88,17 +88,14 @@ community-guideline issue. Shot list and re-record instructions:
 - Source repository: `https://github.com/RoQuKftas/minion-triage` (public)
 - Demo video: `https://youtu.be/g3sz0a3ANik` (unlisted); the same file is in
   the repository
-- Pull request to the Hackathon #5 repository: **verified target, not yet
-  opened.** The hackathon docs (`docs.cortensor.network/.../hackathon-5`, read
-  2026-12-06) still say the dedicated submission repository "will be added
-  before kickoff" and name no URL. The de facto target is
-  `cortensor/community-projects`: as of 2026-12-06 it has an open PR series
-  `[Hackathon #5] feat(apps): add <name> (v0.1.0, MIT, openminion==0.1.25)`,
-  most recently #139 (2026-12-06 12:22 UTC), each adding
-  `apps/<name>/{README,STATUS,RELEASE,PROJECTS.yml,BUILDING_BLOCKS_TESTED,WHAT_WE_LEARNED}`.
-  A matching package for `apps/minion-triage` is committed on the fork branch
-  `dev-roqukftas` of `RoQuKftas/community-projects`; the project is MIT, as the
-  hub asks.
+- Pull request to the Hackathon #5 repository:
+  **https://github.com/cortensor/community-projects/pull/140** — open
+  2026-12-06 23:13 KST, 1 commit on `RoQuKftas:dev-roqukftas` → `cortensor:main`,
+  adding `apps/minion-triage/` (`README`, `STATUS`, `RELEASE`, `PROJECTS.yml`,
+  `BUILDING_BLOCKS_TESTED`, `WHAT_WE_LEARNED`, source, tests and the run
+  evidence). The hackathon docs still name no dedicated repository URL, so this
+  follows the de facto target: the open `[Hackathon #5]` PR series in
+  `cortensor/community-projects`, of which this is #140.
 
 ## Bonus issue status (checked 2026-12-06)
 

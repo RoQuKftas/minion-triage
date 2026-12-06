@@ -11,6 +11,9 @@ report: every finding in [`docs/BUILDING_BLOCKS.md`](docs/BUILDING_BLOCKS.md)
 was produced by running the shipped code against OpenMinion `0.1.25`, not by
 reading it.
 
+- Demo video: https://youtu.be/g3sz0a3ANik (unlisted)
+- Hackathon PR: https://github.com/cortensor/community-projects/pull/140
+
 ```
 $ minion-triage triage --repo openminion/openminion --limit 4 --mode inline
 # Triage brief — openminion/openminion
