@@ -3,7 +3,7 @@
 Paste-ready copy for the BUIDL form.
 
 Repository (live, public, verified 2026-12-06 23:00 KST):
-`https://github.com/RoQuKftas/minion-triage` — Apache-2.0, 5 commits, `main`.
+`https://github.com/RoQuKftas/minion-triage` — Apache-2.0, `main`.
 
 ## Title
 

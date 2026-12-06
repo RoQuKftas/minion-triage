@@ -1,8 +1,21 @@
 # Draft GitHub issues for openminion/openminion
 
-Ready to post once the builder's GitHub connection is restored. The hackathon
-gives bonus consideration only when a report is acknowledged *and* followed by a
-fix PR, so these are written as maintainer-grade reports: version, environment,
+**Status 2026-12-06: verified against the live tracker — both drafts duplicate
+open issues, so neither was filed.**
+
+- Issue 1 (retry / `Retry-After`) → already open as **#717** (2026-11-10) and
+  **#759**.
+- Issue 2 (closure judge discards a finished turn) → already open as **#720**
+  (2026-11-10) and **#905**.
+- The `sessctl` / `web3` crash named as a smaller report is **#966**, confirmed
+  in scope by a maintainer on 2026-12-03 with fix PR **#970** open.
+
+The hackathon bonus needs an *original* report that maintainers acknowledge,
+followed by a substantive fix PR, so posting these again would not qualify.
+They are kept below as the evidence record of what this build found, and as
+material for a comment on the existing issues instead.
+
+Written as maintainer-grade reports: version, environment,
 repro, expected/actual, impact, logs.
 
 ---
