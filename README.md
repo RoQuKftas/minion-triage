@@ -25,9 +25,10 @@ Open issues reviewed: 4
 
 ## Demo
 
-[**1:48 demo video**](video/minion-triage-demo.mp4) — rendered from the
-recorded run (gateway request log, report file, ledger). Shot list and
-re-record instructions: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
+[**1:48 demo video — YouTube**](https://youtu.be/g3sz0a3ANik) (unlisted), also
+in the repository as [`video/minion-triage-demo.mp4`](video/minion-triage-demo.mp4).
+Rendered from the recorded run (gateway request log, report file, ledger). Shot
+list and re-record instructions: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
 
 ![Real model, real issues: three gateway calls, then the report](docs/demo-run.png)
 
@@ -116,7 +117,7 @@ scripts/
   run_live.py             live run with the pacing proxy
   live_run.sh             thin wrapper around the CLI
 video/
-  minion-triage-demo.mp4 demo, rendered from the recorded run
+  minion-triage-demo.mp4 1:48 demo, rendered from the recorded run
 docs/
   BUILDING_BLOCKS.md      what worked, what broke, per OpenMinion building block
   PRODUCT_FEEDBACK.md     the same findings as actionable product feedback

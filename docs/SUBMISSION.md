@@ -74,21 +74,20 @@ and `docs/PRODUCT_FEEDBACK.md` in the repository.
 
 ## Demo
 
-`video/minion-triage-demo.mp4` — 97 seconds, 1280×720, 833 KB, rendered from the
-recorded run (gateway request log, report file, ledger). Shot list and
-re-record instructions: `docs/DEMO_SCRIPT.md`.
+**YouTube: `https://youtu.be/g3sz0a3ANik`** — 1:48, 1280×720, unlisted, rendered
+from the recorded run (gateway request log, report file, ledger). Uploaded
+2026-12-06 23:10 KST on the builder's channel; checks report no copyright or
+community-guideline issue. Shot list and re-record instructions:
+`docs/DEMO_SCRIPT.md`.
 
-- Direct link (downloads the file, HTTP 200):
+- Also in the repository (download link, HTTP 200):
   `https://github.com/RoQuKftas/minion-triage/raw/main/video/minion-triage-demo.mp4`
-- GitHub's file page shows a download link rather than an inline player, so a
-  YouTube upload is still the better link for judges. Not uploaded yet: it
-  needs the builder's YouTube account.
 
 ## Links
 
 - Source repository: `https://github.com/RoQuKftas/minion-triage` (public)
-- Demo video: `video/minion-triage-demo.mp4` in the repository (see above);
-  YouTube link pending
+- Demo video: `https://youtu.be/g3sz0a3ANik` (unlisted); the same file is in
+  the repository
 - Pull request to the Hackathon #5 repository: **verified target, not yet
   opened.** The hackathon docs (`docs.cortensor.network/.../hackathon-5`, read
   2026-12-06) still say the dedicated submission repository "will be added
