@@ -1,8 +1,9 @@
 # DoraHacks submission text — Cortensor Hackathon #5
 
-Paste-ready copy for the BUIDL form. Repository:
-`https://github.com/RoQuKftas/minion-triage` (public once the GitHub connection is
-restored — see `handoffs/🚀-dorahacks-cortensor-5-착수`).
+Paste-ready copy for the BUIDL form.
+
+Repository (live, public, verified 2026-12-06 23:00 KST):
+`https://github.com/RoQuKftas/minion-triage` — Apache-2.0, 5 commits, `main`.
 
 ## Title
 
@@ -73,20 +74,51 @@ and `docs/PRODUCT_FEEDBACK.md` in the repository.
 
 ## Demo
 
-`video/minion-triage-demo.mp4` — 97 seconds, rendered from the recorded run
-(gateway request log, report file, ledger). Shot list and re-record
-instructions: `docs/DEMO_SCRIPT.md`.
+`video/minion-triage-demo.mp4` — 97 seconds, 1280×720, 833 KB, rendered from the
+recorded run (gateway request log, report file, ledger). Shot list and
+re-record instructions: `docs/DEMO_SCRIPT.md`.
 
-## Links to fill in
+- Direct link (downloads the file, HTTP 200):
+  `https://github.com/RoQuKftas/minion-triage/raw/main/video/minion-triage-demo.mp4`
+- GitHub's file page shows a download link rather than an inline player, so a
+  YouTube upload is still the better link for judges. Not uploaded yet: it
+  needs the builder's YouTube account.
 
-- Source repository: `https://github.com/RoQuKftas/minion-triage`
-- Demo video: attach `video/minion-triage-demo.mp4` (or upload to YouTube and
-  paste the link)
-- Pull request to the Hackathon #5 repository: **blocked** — the announced
-  submission repository is not yet visible in the hackathon docs, and the
-  builder's GitHub connection was offline during the build window.
-  `cortensor/community-projects` (branch scheme `dev-{userid}`) is the closest
-  published target found.
+## Links
+
+- Source repository: `https://github.com/RoQuKftas/minion-triage` (public)
+- Demo video: `video/minion-triage-demo.mp4` in the repository (see above);
+  YouTube link pending
+- Pull request to the Hackathon #5 repository: **verified target, not yet
+  opened.** The hackathon docs (`docs.cortensor.network/.../hackathon-5`, read
+  2026-12-06) still say the dedicated submission repository "will be added
+  before kickoff" and name no URL. The de facto target is
+  `cortensor/community-projects`: as of 2026-12-06 it has an open PR series
+  `[Hackathon #5] feat(apps): add <name> (v0.1.0, MIT, openminion==0.1.25)`,
+  most recently #139 (2026-12-06 12:22 UTC), each adding
+  `apps/<name>/{README,STATUS,RELEASE,PROJECTS.yml,BUILDING_BLOCKS_TESTED,WHAT_WE_LEARNED}`.
+  A matching package for `apps/minion-triage` is prepared and waits for the
+  builder's go-ahead (and a license decision: the hub asks for MIT, this
+  project is Apache-2.0).
+
+## Bonus issue status (checked 2026-12-06)
+
+The two reports drafted in `docs/ISSUE_DRAFT.md` duplicate issues that are
+already open, so neither has been filed:
+
+- retry / `Retry-After` overshoot → openminion/openminion **#717**
+  ("Provider retry ignores Retry-After on 429", open since 2026-11-10), also
+  **#759**.
+- closure judge discards a finished turn → **#720** ("Closure judge can replace
+  a valid output_type answer with a truncated copy", open since 2026-11-10) and
+  **#905** ("brain: fail closed when the closure judge raises").
+- `sessctl` / `web3` → **#966**, already confirmed in scope by a maintainer on
+  2026-12-03, with fix PR **#970** open.
+
+The bonus needs an *original* report plus a substantive fix PR, so a fresh
+duplicate would not qualify and would only add noise. The remaining option is a
+comment with this project's independent 0.1.25 evidence on #717/#720, or a new
+finding we have not hit yet.
 
 ## Eligibility notes
 
