@@ -106,7 +106,7 @@ scripts/
   run_live.py             live run with the pacing proxy
   live_run.sh             thin wrapper around the CLI
 video/
-  minion-triage-demo.mp4 92-second demo, rendered from the recorded run
+  minion-triage-demo.mp4 97-second demo, rendered from the recorded run
 docs/
   BUILDING_BLOCKS.md      what worked, what broke, per OpenMinion building block
   PRODUCT_FEEDBACK.md     the same findings as actionable product feedback

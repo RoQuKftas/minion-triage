@@ -1,6 +1,6 @@
 # Demo — shot list and how to record it again
 
-The shipped video is `video/minion-triage-demo.mp4` (92 seconds, 1280×720).
+The shipped video is `video/minion-triage-demo.mp4` (97 seconds, 1280×720).
 It is rendered from the recorded run in `reports/` and
 `runs/gateway-requests.jsonl` by `scripts/make_demo_video.py`, because the
 builder environment has no screen recorder. Every number on screen comes from

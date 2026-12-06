@@ -73,7 +73,7 @@ and `docs/PRODUCT_FEEDBACK.md` in the repository.
 
 ## Demo
 
-`video/minion-triage-demo.mp4` — 92 seconds, rendered from the recorded run
+`video/minion-triage-demo.mp4` — 97 seconds, rendered from the recorded run
 (gateway request log, report file, ledger). Shot list and re-record
 instructions: `docs/DEMO_SCRIPT.md`.
 
