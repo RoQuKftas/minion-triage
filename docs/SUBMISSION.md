@@ -5,6 +5,20 @@ Paste-ready copy for the BUIDL form.
 Repository (live, public, verified 2026-12-06 23:00 KST):
 `https://github.com/RoQuKftas/minion-triage` — MIT, `main`.
 
+## DoraHacks submission (submitted 2026-12-07 07:44 KST)
+
+- Hackathon: **Cortensor Hackathon #5** (`https://dorahacks.io/hackathon/2418/detail`)
+- BUIDL: **Triage Minion** — `https://dorahacks.io/build/53527`
+- Status: **Submitted, Under Review** (editable until judging). The hackathon
+  page button changed from `Submit Build` to `Manage Submission`, and the Builds
+  tab lists it as `Your Build / Under Review`.
+- Submitted as a solo builder (`Looking for teammates: No`), tag `AI`, links =
+  this repository + the unlisted demo video.
+- Contact information (visible only to organizers and DoraHacks support):
+  Telegram primary `@Kftas`; backup Discord `Kftas`. The phone number was not
+  disclosed.
+- Evidence screenshots: `docs/dorahacks/` in this repository.
+
 ## Title
 
 Triage Minion — a repeatable issue-triage agent on the OpenMinion 0.1 Python SDK
