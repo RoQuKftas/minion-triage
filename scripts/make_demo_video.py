@@ -110,7 +110,10 @@ def draw_scene(scene: Scene) -> Path:
 def build_scenes() -> list[Scene]:
     report_json = json.loads(next((ROOT / "reports").glob("triage-*.json")).read_text())
     report = report_json["report"]
-    gateway = [json.loads(line) for line in (ROOT / "runs" / "gateway-requests.jsonl").read_text().splitlines()]
+    log_path = ROOT / "runs" / "triage-run-requests.jsonl"
+    if not log_path.exists():
+        log_path = ROOT / "runs" / "gateway-requests.jsonl"
+    gateway = [json.loads(line) for line in log_path.read_text().splitlines()]
 
     scenes: list[Scene] = []
     scenes.append(
@@ -160,7 +163,17 @@ def build_scenes() -> list[Scene]:
                 0,
             )
         )
-    scenes.append(Scene("03-run", request_lines, len(gateway) * 3.2 + 3.0))
+    request_lines += [
+        ("dim", "", 0),
+        ("ok", "[agent] inline model turn (3 llm calls)  ·  model: gpt-oss-20b, OpenAI-compatible gateway", 0),
+        ("dim", "", 0),
+        ("out", "[minion-triage] wrote reports/triage-2026-12-06-2213.md", 0),
+        ("out", "[minion-triage] wrote reports/triage-2026-12-06-2213.json", 0),
+        ("dim", "", 0),
+        ("dim", "one 402 (free gateway: 1 reply / 45 s) was absorbed by the local pacing proxy, then 200", 0),
+        ("dim", "on Cortensor Portal the same command is a direct call: no proxy, no waiting", 0),
+    ]
+    scenes.append(Scene("03-run", request_lines, len(gateway) * 3.2 + 8.0))
 
     table: list[tuple[str, str, int]] = [
         ("h1", "The result", 0),
