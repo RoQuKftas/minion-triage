@@ -25,7 +25,7 @@ Open issues reviewed: 4
 
 ## Demo
 
-[**97-second demo video**](video/minion-triage-demo.mp4) — rendered from the
+[**1:48 demo video**](video/minion-triage-demo.mp4) — rendered from the
 recorded run (gateway request log, report file, ledger). Shot list and
 re-record instructions: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
 
@@ -116,7 +116,7 @@ scripts/
   run_live.py             live run with the pacing proxy
   live_run.sh             thin wrapper around the CLI
 video/
-  minion-triage-demo.mp4 97-second demo, rendered from the recorded run
+  minion-triage-demo.mp4 demo, rendered from the recorded run
 docs/
   BUILDING_BLOCKS.md      what worked, what broke, per OpenMinion building block
   PRODUCT_FEEDBACK.md     the same findings as actionable product feedback
@@ -156,4 +156,5 @@ issue payloads in `tests/fixtures/`, which are public issues of
 
 ## License
 
-Apache-2.0.
+MIT. The full text is in [`LICENSE`](LICENSE); this is the shared MIT License
+requested for `cortensor/community-projects`.

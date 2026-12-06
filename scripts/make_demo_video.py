@@ -238,7 +238,7 @@ def build_scenes() -> list[Scene]:
         ("cmd", "minion-triage triage --repo openminion/openminion --limit 5 --mode tools", 0),
         ("dim", "", 0),
         ("body", "Same code path on Portal, Ollama, or any OpenAI-compatible endpoint.", 0),
-        ("body", "Apache-2.0 · AI-assisted development disclosed in README.md", 0),
+        ("body", "MIT · AI-assisted development disclosed in README.md", 0),
         ("dim", "", 0),
         ("dim", "Submitted to Cortensor Hackathon #5 · DoraHacks", 0),
     ]

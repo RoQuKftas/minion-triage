@@ -3,7 +3,7 @@
 Paste-ready copy for the BUIDL form.
 
 Repository (live, public, verified 2026-12-06 23:00 KST):
-`https://github.com/RoQuKftas/minion-triage` — Apache-2.0, `main`.
+`https://github.com/RoQuKftas/minion-triage` — MIT, `main`.
 
 ## Title
 
@@ -97,9 +97,9 @@ re-record instructions: `docs/DEMO_SCRIPT.md`.
   `[Hackathon #5] feat(apps): add <name> (v0.1.0, MIT, openminion==0.1.25)`,
   most recently #139 (2026-12-06 12:22 UTC), each adding
   `apps/<name>/{README,STATUS,RELEASE,PROJECTS.yml,BUILDING_BLOCKS_TESTED,WHAT_WE_LEARNED}`.
-  A matching package for `apps/minion-triage` is prepared and waits for the
-  builder's go-ahead (and a license decision: the hub asks for MIT, this
-  project is Apache-2.0).
+  A matching package for `apps/minion-triage` is committed on the fork branch
+  `dev-roqukftas` of `RoQuKftas/community-projects`; the project is MIT, as the
+  hub asks.
 
 ## Bonus issue status (checked 2026-12-06)
 
