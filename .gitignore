@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+tmp/
+state/paced-agents.json
+runs/raw-reply-*.txt
+video/*.png
+video/concat.txt
+scripted_log.jsonl
